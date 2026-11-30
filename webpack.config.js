@@ -13,7 +13,7 @@ module.exports = {
     path: path.resolve(__dirname, 'dist'), // La carpeta donde se generará la salida
     filename: 'bundle.js', // El nombre del archivo JS empaquetado
     clean: true, // Limpia la carpeta 'dist' antes de cada construcción
-    publicPath: '/'
+    publicPath: './'
   },
 
   // Configuración del servidor de desarrollo

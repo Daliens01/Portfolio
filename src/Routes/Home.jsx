@@ -1,5 +1,4 @@
 import React from "react";
-import TimeLine from "../pages/timeline";
 import AboutMe from "./AboutMe";
 import Projects from "./projects";
 import MyCarrousell from "./carousell";

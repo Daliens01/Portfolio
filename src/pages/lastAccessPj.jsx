@@ -4,8 +4,6 @@ import dark from "../assets/dark.png"
 import select from "../assets/select.png"
 import table from "../assets/table.png"
 import downloadbutton from "../assets/downloadbutton.png"
-import downloadedfile from "../assets/downloadedfile.png"
-
 import reactimg from "../assets/react.png"
 import nodeimg from "../assets/node.png"
 import mysqlimg from "../assets/mysql.png"
