@@ -4,7 +4,7 @@ import liketodo from "../assets/liketodo.jpg"
 import lifeprogress from "../assets/lifeprogress.jpg"
 const AboutMe = () => {
   return (
-    <div className="grid grid-cols-1 gap-2  md:grid-cols-3 my-4 justify-items-center ">
+    <div className="grid grid-cols-1 gap-2  md:grid-cols-3 my-4 justify-items-center  ">
       {/* who am i */}
       <div className="mb-4 flex flex-col   transition duration-300 hover:-translate-y-1 hover:scale-105 md:w-[450px] w-[320px]  h-[330px] md:h-[341px]
       rounded-lg shadow-sm md:flex-row md:max-w-xl main-who-i-am 

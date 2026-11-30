@@ -19,7 +19,7 @@ const Projects = () => {
                             <h5 className="mb-2 text-lg md:text-2xl font-bold tracking-tight text-gray-900 ">Last Access app for Moodle</h5>
                         </a>
 
-                        <p className="mb-3 text-sm md:text-base font-normal text-gray-700 ">
+                        <p className="mb-3 text-sm md:text-base font-normal text-gray-100 ">
                             Its an internal app developed by me to see how many students are not entering to their courses for at least 15 days</p>
                     </div>
                     <div className='md:pb-3 md:pr-3 place-self-center pb-2 md:place-self-end'>
@@ -44,7 +44,7 @@ const Projects = () => {
                         <a>
                             <h5 className="mb-2  text-lg md:text-2xl font-bold tracking-tight text-gray-900 ">Book: The Phantom - Hidden Souls {"(Spanish Version)"}</h5>
                         </a>
-                        <p className="mb-3 text-sm md:text-base font-normal text-gray-700">this is my first book released in wattpad at the moment. its only in spanish</p>
+                        <p className="mb-3 text-sm md:text-base font-normal text-gray-100">this is my first book released in wattpad at the moment. its only in spanish</p>
                     </div>
                     <div className='md:pb-3 md:pr-3 place-self-center pb-3 md:place-self-end '>
                         <a href="https://www.wattpad.com/story/416781650?utm_source=android&utm_medium=link&utm_content=share_writing&wp_page=create&wp_uname=berthortiz"
