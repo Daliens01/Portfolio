@@ -1,5 +1,6 @@
 import React from "react";
-import { useLocation } from "react-router-dom"
+import { useLocation, Link } from "react-router-dom";
+
 const Nav = () => {
     const [isAtBottom, setIsAtBottom] = React.useState(false);
 
@@ -7,7 +8,6 @@ const Nav = () => {
         const handleScroll = () => {
             const scrollPosition = window.scrollY + window.innerHeight;
             const totalHeight = document.documentElement.scrollHeight;
-            // Margen de 20px por redondeos o rebotes de scroll
             setIsAtBottom(scrollPosition >= totalHeight - 300);
         };
 
@@ -16,31 +16,46 @@ const Nav = () => {
         return () => window.removeEventListener("scroll", handleScroll);
     }, []);
 
+    const scrollToSection = (e, id) => {
+        e.preventDefault();
+        const element = document.getElementById(id);
+        if (element) {
+            element.scrollIntoView({ behavior: "smooth" });
+        }
+    };
+
     const textColorClass = isAtBottom ? "text-white" : "text-gray-700";
     const location = useLocation().pathname;
-    return (
-        <nav className=" justify-items-center nav py-2  sticky top-0 z-50 transition-colors duration-300">
-            {location == "/" ?
-                <ul className={`grid grid-flow-col font-bold transition-colors duration-300 ${textColorClass}`} >
-                    <li className="  p-1.5 mx-5  ">
-                        {location == "/" ? <a href={"/#carousell"} >Home</a> : null}
-                    </li>
-                    <li className="  p-1.5 mx-5 ">
-                        {location == "/" ? <a href={"/#projects"} >My projects</a> : null}
-                    </li>
-                    <li className="  p-1.5 mx-5  ">
-                        {location == "/" ? <a href="/#about" >About Me</a> : null}
-                    </li>
-                </ul>
-                :
-                <ul className={`grid grid-flow-col font-bold transition-colors duration-300 ${textColorClass}`}>
-                    <li className="  p-1.5 mx-5  ">
-                        <a href="/"> Home</a>
-                    </li>
-                </ul>
-            }
-        </nav>
-    )
-}
 
-export default Nav
+    return (
+        <nav className="justify-items-center nav py-2 sticky top-0 z-50 transition-colors duration-300">
+            {location === "/" ? (
+                <ul className={`grid grid-flow-col font-bold transition-colors duration-300 ${textColorClass}`}>
+                    <li className="p-1.5 mx-5">
+                        <a href="#carousell" onClick={(e) => scrollToSection(e, "carousell")}>
+                            Home
+                        </a>
+                    </li>
+                    <li className="p-1.5 mx-5">
+                        <a href="#projects" onClick={(e) => scrollToSection(e, "projects")}>
+                            My projects
+                        </a>
+                    </li>
+                    <li className="p-1.5 mx-5">
+                        <a href="#about" onClick={(e) => scrollToSection(e, "about")}>
+                            About Me
+                        </a>
+                    </li>
+                </ul>
+            ) : (
+                <ul className={`grid grid-flow-col font-bold transition-colors duration-300 ${textColorClass}`}>
+                    <li className="p-1.5 mx-5">
+                        <Link to="/">Home</Link>
+                    </li>
+                </ul>
+            )}
+        </nav>
+    );
+};
+
+export default Nav;

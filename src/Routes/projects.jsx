@@ -1,5 +1,6 @@
 import React from 'react'
 import BgHome from "../assets/dark.png"
+import { Link } from 'react-router-dom'
 const Projects = () => {
     return (
         <div className='my-8  '>
@@ -23,7 +24,7 @@ const Projects = () => {
                             Its an internal app developed by me to see how many students are not entering to their courses for at least 15 days</p>
                     </div>
                     <div className='md:pb-3 md:pr-3 place-self-center pb-2 md:place-self-end'>
-                        <a href="/lastaccessproject" className="inline-flex items-center px-3 py-2  text-sm font-medium text-center
+                        <Link to="/lastaccessproject" className="inline-flex items-center px-3 py-2  text-sm font-medium text-center
                            text-green-300 bg-gradient-to-br from-green-400/30 via-green-600/20 to-transparent backdrop-blur-md 
                            saturate-150 border border-emerald-200/30 shadow-emerald-950/30 rounded-md hover:from-green-800/30 hover:via-green-800/20
                            transition  duration-200  hover:-translate-y-1 hover:scale-95 ">
@@ -31,7 +32,7 @@ const Projects = () => {
                             <svg className="rtl:rotate-180 w-3.5 h-3.5 ms-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 14 10">
                                 <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 5h12m0 0L9 1m4 4L9 9" />
                             </svg>
-                        </a>
+                        </Link>
                     </div>
                 </div>
                 <div className="justify-self-center w-44   grid  grid-cols-1 md:w-xs md:h-full 

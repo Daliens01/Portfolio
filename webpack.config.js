@@ -13,8 +13,9 @@ module.exports = {
     path: path.resolve(__dirname, 'dist'), // La carpeta donde se generará la salida
     filename: 'bundle.js', // El nombre del archivo JS empaquetado
     clean: true, // Limpia la carpeta 'dist' antes de cada construcción
-    // publicPath: './'
-    publicPath: process.env.NODE_ENV === "production" ? "/Portfolio/" : "/",
+    publicPath: './',
+    // publicPath: process.env.NODE_ENV === "production" ? "/Portfolio/" : "/",
+    assetModuleFilename: "[name][ext]",
   },
 
   // Configuración del servidor de desarrollo
@@ -41,7 +42,7 @@ module.exports = {
       },
       {
         test: /\.(png|jpe?g|gif)$/i,
-        loader: 'file-loader'
+        loader: 'file-loader',
       },
       {
         test: /\.css$/i,

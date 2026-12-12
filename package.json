@@ -7,7 +7,7 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "webpack serve --config webpack.config.js --mode development",
     "build": "webpack --config webpack.config.js --mode production",
-   "start": "npx serve dist -s -p 3000"
+    "start": "npx serve dist -s -p 3000"
   },
   "keywords": [],
   "author": "herb ortiz",
@@ -15,6 +15,7 @@
   "dependencies": {
     "@tailwindcss/postcss": "^4.1.8",
     "file-loader": "^6.2.0",
+    "hash-router": "^0.4.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "react-router-dom": "^6.30.1",
